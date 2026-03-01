@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabuada JS</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+    <script src="./JS/script.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.cdnfonts.com/css/poppins" rel="stylesheet">
+    <link rel="shortcut icon" href="./images/calc-svgrepo-com.png" type="image/x-icon">
+    <!--Toastify-notifications JS-->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js" defer></script>
+</head>
+<body>
+    <h1>Tabuada JavaScript <i class="fa-solid fa-calculator fa-lg"></i></h1>
+    <h2>Digite um número e confirme para gerar uma tabuada</h2>
+    <form action="" id="multiplication-form">
+        <div id="form-container">
+            <div class="box-input">
+                <label for="number">Tabuada do:</label>
+                <input 
+                    type="number" 
+                    name="number" 
+                    id="number" 
+                    placeholder="3" 
+                />
+            </div>
+            <div class="box-input">
+                <label for="multiplicator">Multiplicar até:</label>
+                <input 
+                    type="number" 
+                    name="multiplicator" 
+                    id="multiplicator" 
+                    value="10"
+                />
+            </div>
+            <input type="submit" value="Calcular">
+        </div>
+    </form>
+
+    <div id="multiplication-table">
+        <h2 id="multiplication-title">Tabuada do número: <span id="chosenNumber">3</span></h2>
+        <div id="multiplication-operations">
+            <p>Informe um número para calcular uma tabuada...</p>
+
+            <!-- <div class="row">                    Manipulação do Obejto DOM via JavaScript!!!
+                <div class="operation">5 x 1 =</div>
+                <div class="result">5</div>
+            </div>
+            <div class="row">
+                <div class="operation">5 x 2 =</div>
+                <div class="result">10</div>
+            </div> -->
+
+        </div>
+    </div>
+</body>
+</html>
